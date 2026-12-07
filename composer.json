@@ -9,6 +9,9 @@
     "phpseclib/mcrypt_compat": "^2.0",
     "php": ">=8.5.1"
   },
+  "conflict": {
+    "mahocommerce/maho": "<25.11.0"
+  },
   "config": {
     "platform": {
       "php": "8.5.1"
