@@ -2,12 +2,15 @@
   "name": "mahocommerce/module-mcrypt-compat",
   "license": "OSL-3.0",
   "type": "maho-module",
-  "description": "Mcrypt compatibility module for Maho >=25.5.0",
+  "description": "Mcrypt compatibility module for Maho >=25.11.0",
   "keywords": ["maho", "mahocommerce", "mcrypt"],
   "homepage": "https://github.com/mahocommerce/module-mcrypt-compat",
   "require": {
     "phpseclib/mcrypt_compat": "^2.0",
     "php": ">=8.5.1"
+  },
+  "conflict": {
+    "mahocommerce/maho": "<25.11.0"
   },
   "config": {
     "platform": {
