@@ -67,7 +67,7 @@ class Varien_Crypt_Mcrypt extends Varien_Crypt_Abstract
 
         if (strlen($key) > $maxKeySize) { // strlen() intentionally, to count bytes, rather than characters
             $this->setHandler(null);
-            throw new Varien_Exception('Maximum key size must be smaller ' . $maxKeySize);
+            throw new \Maho\Exception('Maximum key size must be smaller ' . $maxKeySize);
         }
 
         mcrypt_generic_init($this->getHandler(), $key, $this->getInitVector());
@@ -84,7 +84,7 @@ class Varien_Crypt_Mcrypt extends Varien_Crypt_Abstract
     public function encrypt($data)
     {
         if (!$this->getHandler()) {
-            throw new Varien_Exception('Crypt module is not initialized.');
+            throw new \Maho\Exception('Crypt module is not initialized.');
         }
         if (strlen($data) == 0) {
             return $data;
@@ -101,7 +101,7 @@ class Varien_Crypt_Mcrypt extends Varien_Crypt_Abstract
     public function decrypt($data)
     {
         if (!$this->getHandler()) {
-            throw new Varien_Exception('Crypt module is not initialized.');
+            throw new \Maho\Exception('Crypt module is not initialized.');
         }
         if (strlen($data) == 0) {
             return $data;
